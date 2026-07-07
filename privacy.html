@@ -38,13 +38,14 @@
     <li><b>Movie and TV data</b> — titles, posters, ratings, streaming availability, and trailers — is fetched from The Movie Database (TMDB), a public catalog API. Requests include only the title/mood/decade you're browsing, never anything that identifies you personally. Minder uses the TMDB API but is not endorsed or certified by TMDB.</li>
     <li><b>On-device taste learning.</b> Minder tunes what shows up next based on your swipes. This model lives entirely on your device and is never uploaded anywhere.</li>
     <li><b>Purchases</b> are handled entirely by Apple's App Store. Minder only checks whether you've subscribed to Pro (unlimited swiping); it never sees your payment details.</li>
+    <li><b>Nearby Sync (optional, off by default)</b> uses your local Wi-Fi network to sync new Want to Watch/Maybe saves directly between Minder installed on your own nearby devices — similar to AirDrop discovery. It requires the Local Network permission, works only while both devices are on the same network with the app open and sync turned on, and nothing is sent anywhere outside that network. This is not iCloud: it cannot verify you're the same person on both devices, so it will sync with any nearby device running Minder with sync enabled.</li>
   </ul>
 
   <h2>Permissions</h2>
-  <p>Minder requests <b>no device permissions</b> — no camera, photos, microphone, location, contacts, or health access of any kind.</p>
+  <p>Minder requests no device permissions except <b>Local Network</b>, and only if you turn on Nearby Sync in Settings — no camera, photos, microphone, location, contacts, or health access of any kind.</p>
 
   <h2>Data sharing</h2>
-  <p>We do not share your data with anyone. The only outside service involved is TMDB for movie/TV data, and Apple's own App Store for purchases, each operating under its own privacy policy.</p>
+  <p>We do not share your data with anyone outside your own devices. The only outside services involved are TMDB for movie/TV data and Apple's own App Store for purchases, each operating under its own privacy policy.</p>
 
   <h2>Children</h2>
   <p>Minder is rated for general audiences and does not knowingly collect personal information from children under 13. We do not target the app at children under 13 and do not require any account to use the app.</p>
